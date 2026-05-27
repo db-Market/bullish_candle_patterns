@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crypto Futures Trading Roadmap – CoinDCX માટે Entry/Exit ગાઈડ ગુજરાતીમાં</title>
+  <link rel="icon" type="image/png" href="./favicon.ico"> 
+  <style id="mcp-host-variables">:root {
+  --color-background-primary: light-dark(rgba(255, 255, 255, 1), rgba(48, 48, 46, 1));
+  --color-background-secondary: light-dark(rgba(245, 244, 237, 1), rgba(38, 38, 36, 1));
+  --color-background-tertiary: light-dark(rgba(250, 249, 245, 1), rgba(20, 20, 19, 1));
+  --color-background-inverse: light-dark(rgba(20, 20, 19, 1), rgba(250, 249, 245, 1));
+  --color-background-ghost: light-dark(rgba(255, 255, 255, 0), rgba(48, 48, 46, 0));
+  --color-background-info: light-dark(rgba(214, 228, 246, 1), rgba(37, 62, 95, 1));
+  --color-background-danger: light-dark(rgba(247, 236, 236, 1), rgba(96, 42, 40, 1));
+  --color-background-success: light-dark(rgba(233, 241, 220, 1), rgba(27, 70, 20, 1));
+  --color-background-warning: light-dark(rgba(246, 238, 223, 1), rgba(72, 58, 15, 1));
+  --color-background-disabled: light-dark(rgba(255, 255, 255, 0.5), rgba(48, 48, 46, 0.5));
+  --color-text-primary: light-dark(rgba(20, 20, 19, 1), rgba(250, 249, 245, 1));
+  --color-text-secondary: light-dark(rgba(61, 61, 58, 1), rgba(194, 192, 182, 1));
+  --color-text-tertiary: light-dark(rgba(115, 114, 108, 1), rgba(156, 154, 146, 1));
+  --color-text-inverse: light-dark(rgba(255, 255, 255, 1), rgba(20, 20, 19, 1));
+  --color-text-info: light-dark(rgba(50, 102, 173, 1), rgba(128, 170, 221, 1));
+  --color-text-danger: light-dark(rgba(127, 44, 40, 1), rgba(238, 136, 132, 1));
+  --color-text-success: light-dark(rgba(38, 91, 25, 1), rgba(122, 185, 72, 1));
+  --color-text-warning: light-dark(rgba(90, 72, 21, 1), rgba(209, 160, 65, 1));
+  --color-text-disabled: light-dark(rgba(20, 20, 19, 0.5), rgba(250, 249, 245, 0.5));
+  --color-text-ghost: light-dark(rgba(115, 114, 108, 0.5), rgba(156, 154, 146, 0.5));
+  --color-border-primary: light-dark(rgba(31, 30, 29, 0.4), rgba(222, 220, 209, 0.4));
+  --color-border-secondary: light-dark(rgba(31, 30, 29, 0.3), rgba(222, 220, 209, 0.3));
+  --color-border-tertiary: light-dark(rgba(31, 30, 29, 0.15), rgba(222, 220, 209, 0.15));
+  --color-border-inverse: light-dark(rgba(255, 255, 255, 0.3), rgba(20, 20, 19, 0.15));
+  --color-border-ghost: light-dark(rgba(31, 30, 29, 0), rgba(222, 220, 209, 0));
+  --color-border-info: light-dark(rgba(70, 130, 213, 1), rgba(70, 130, 213, 1));
+  --color-border-danger: light-dark(rgba(167, 61, 57, 1), rgba(205, 92, 88, 1));
+  --color-border-success: light-dark(rgba(67, 116, 38, 1), rgba(89, 145, 48, 1));
+  --color-border-warning: light-dark(rgba(128, 92, 31, 1), rgba(168, 120, 41, 1));
+  --color-border-disabled: light-dark(rgba(31, 30, 29, 0.1), rgba(222, 220, 209, 0.1));
+  --color-ring-primary: light-dark(rgba(20, 20, 19, 0.7), rgba(250, 249, 245, 0.7));
+  --color-ring-secondary: light-dark(rgba(61, 61, 58, 0.7), rgba(194, 192, 182, 0.7));
+  --color-ring-inverse: light-dark(rgba(255, 255, 255, 0.7), rgba(20, 20, 19, 0.7));
+  --color-ring-info: light-dark(rgba(50, 102, 173, 0.5), rgba(128, 170, 221, 0.5));
+  --color-ring-danger: light-dark(rgba(167, 61, 57, 0.5), rgba(205, 92, 88, 0.5));
+  --color-ring-success: light-dark(rgba(67, 116, 38, 0.5), rgba(89, 145, 48, 0.5));
+  --color-ring-warning: light-dark(rgba(128, 92, 31, 0.5), rgba(168, 120, 41, 0.5));
+  --font-sans: Anthropic Sans, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-text-xs-size: 12px;
+  --font-text-sm-size: 14px;
+  --font-text-md-size: 16px;
+  --font-text-lg-size: 20px;
+  --font-heading-xs-size: 12px;
+  --font-heading-sm-size: 14px;
+  --font-heading-md-size: 16px;
+  --font-heading-lg-size: 20px;
+  --font-heading-xl-size: 24px;
+  --font-heading-2xl-size: 28px;
+  --font-heading-3xl-size: 36px;
+  --font-text-xs-line-height: 1.4;
+  --font-text-sm-line-height: 1.4;
+  --font-text-md-line-height: 1.4;
+  --font-text-lg-line-height: 1.25;
+  --font-heading-xs-line-height: 1.4;
+  --font-heading-sm-line-height: 1.4;
+  --font-heading-md-line-height: 1.4;
+  --font-heading-lg-line-height: 1.25;
+  --font-heading-xl-line-height: 1.25;
+  --font-heading-2xl-line-height: 1.1;
+  --font-heading-3xl-line-height: 1;
+  --border-radius-xs: 4px;
+  --border-radius-sm: 6px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 10px;
+  --border-radius-xl: 12px;
+  --border-radius-full: 9999px;
+  --border-width-regular: 0.5px;
+  --shadow-hairline: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}</style>
+<style>
+*{box-sizing:border-box}
+h2.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+.wrap{padding:4px 0 12px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.tab{font-size:13px;padding:6px 14px;border-radius:20px;border:0.5px solid var(--color-border-secondary);background:transparent;color:var(--color-text-secondary);cursor:pointer}
+.tab.on{background:var(--color-background-success);color:var(--color-text-success);border-color:transparent;font-weight:500}
+.pg{display:none}.pg.on{display:block}
+.card{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:16px 18px;margin-bottom:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.mini{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:12px 14px}
+.lbl{font-size:11px;color:var(--color-text-secondary);margin-bottom:3px;text-transform:uppercase;letter-spacing:.4px}
+.val{font-size:13px;font-weight:500;color:var(--color-text-primary);line-height:1.5}
+h3{font-size:15px;font-weight:500;margin:0 0 12px;color:var(--color-text-primary)}
+p,li{font-size:13px;color:var(--color-text-secondary);line-height:1.7;margin:0 0 6px}
+strong{font-weight:500;color:var(--color-text-primary)}
+.ok{background:var(--color-background-success);border-left:3px solid var(--color-border-success);border-radius:0 var(--border-radius-md) var(--border-radius-md) 0;padding:9px 13px;margin-bottom:9px}
+.warn{background:#FAEEDA;border-left:3px solid #EF9F27;border-radius:0 var(--border-radius-md) var(--border-radius-md) 0;padding:9px 13px;margin-bottom:9px}
+.bad{background:var(--color-background-danger);border-left:3px solid var(--color-border-danger);border-radius:0 var(--border-radius-md) var(--border-radius-md) 0;padding:9px 13px;margin-bottom:9px}
+.step-row{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}
+.step-n{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;font-size:12px;font-weight:500;flex-shrink:0;margin-top:1px;background:var(--color-background-success);color:var(--color-text-success)}
+.badge{display:inline-block;font-size:11px;font-weight:500;padding:2px 9px;border-radius:20px;margin-right:5px}
+.bg{background:var(--color-background-success);color:var(--color-text-success)}
+.br{background:var(--color-background-danger);color:var(--color-text-danger)}
+.ba{background:#FAEEDA;color:#854F0B}
+.bb{background:var(--color-background-info);color:var(--color-text-info)}
+.pat-card{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:14px;cursor:pointer;border:0.5px solid var(--color-border-tertiary);transition:border-color .15s;text-align:center}
+.pat-card:hover,.pat-card.on{border-color:var(--color-border-success)}
+.pat-name{font-size:13px;font-weight:500;color:var(--color-text-primary);margin:8px 0 3px}
+.pat-sub{font-size:11px;color:var(--color-text-secondary)}
+.quiz-opt{width:100%;text-align:left;font-size:13px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--color-border-secondary);background:transparent;color:var(--color-text-primary);cursor:pointer;margin-bottom:7px;transition:all .15s}
+.quiz-opt:hover{background:var(--color-background-secondary)}
+.quiz-opt.correct{background:var(--color-background-success);border-color:var(--color-border-success);color:var(--color-text-success)}
+.quiz-opt.wrong{background:var(--color-background-danger);border-color:var(--color-border-danger);color:var(--color-text-danger)}
+canvas{display:block}
+</style>
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+  <div class="container">
+<h2 class="sr-only">Bullish Candle Patterns – ગુજરાતીમાં 6 patterns સાથે complete guide</h2>
+<div class="wrap">
+
+<div class="tabs">
+  <button class="tab on" onclick="showPg('overview')">6 Patterns</button>
+  <button class="tab" onclick="showPg('single')">Single Candle</button>
+  <button class="tab" onclick="showPg('double')">Double Candle</button>
+  <button class="tab" onclick="showPg('chart')">Live Chart</button>
+  <button class="tab" onclick="showPg('rules')">Entry/Exit Rules</button>
+  <button class="tab" onclick="showPg('quiz')">Quiz</button>
+</div>
+
+<!-- OVERVIEW -->
+<div id="pg-overview" class="pg on">
+  <div class="card">
+    <h3>6 Bullish Candle Patterns – Overview (Visual)</h3>
+    <canvas id="ovCanvas" height="180" style="width:100%;background:var(--color-background-secondary);border-radius:var(--border-radius-md)"></canvas>
+    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:10px" id="ov-labels"></div>
+  </div>
+  <div class="card">
+    <h3>Bullish Pattern Logic – Bulls vs Bears</h3>
+    <div class="ok"><p>Bullish pattern = Support zone ઉઘડ Bears (sellers) ઉઘડ Bulls (buyers) ને defeat. Price વધવાનો signal.</p></div>
+    <div class="grid3">
+      <div class="mini"><div class="lbl">Location</div><div class="val">Support zone / Downtrend bottom</div></div>
+      <div class="mini"><div class="lbl">Trend</div><div class="val">Downtrend ઉઘડ appear</div></div>
+      <div class="mini"><div class="lbl">Confirmation</div><div class="val">Next candle bullish close</div></div>
+      <div class="mini"><div class="lbl">Long Entry</div><div class="val">Confirm candle close ઉઘડ Buy</div></div>
+      <div class="mini"><div class="lbl">Stop Loss</div><div class="val">Pattern low ની 1-2% નીચે</div></div>
+      <div class="mini"><div class="lbl">Target</div><div class="val">Next Resistance level</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- SINGLE CANDLE -->
+<div id="pg-single" class="pg">
+  <div class="card">
+    <h3>Single Candle Bullish Patterns</h3>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px" id="single-grid"></div>
+  </div>
+  <div class="card" id="single-detail">
+    <div id="single-detail-content"></div>
+  </div>
+</div>
+
+<!-- DOUBLE CANDLE -->
+<div id="pg-double" class="pg">
+  <div class="card">
+    <h3>Multi-Candle Bullish Patterns</h3>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px" id="double-grid"></div>
+  </div>
+  <div class="card" id="double-detail">
+    <div id="double-detail-content"></div>
+  </div>
+</div>
+
+<!-- LIVE CHART -->
+<div id="pg-chart" class="pg">
+  <div class="card">
+    <h3>Live Chart – Bullish Pattern Recognition</h3>
+    <canvas id="liveChart" height="300" style="width:100%;background:var(--color-background-secondary);border-radius:var(--border-radius-md)"></canvas>
+    <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+      <button class="tab on" id="btn-hm" onclick="loadLive('hm',this)" style="font-size:12px;padding:5px 12px">Hammer</button>
+      <button class="tab" id="btn-be" onclick="loadLive('be',this)" style="font-size:12px;padding:5px 12px">Bull Engulfing</button>
+      <button class="tab" id="btn-ms" onclick="loadLive('ms',this)" style="font-size:12px;padding:5px 12px">Morning Star</button>
+    </div>
+    <div id="live-desc" style="margin-top:12px"></div>
+  </div>
+</div>
+
+<!-- RULES -->
+<div id="pg-rules" class="pg">
+  <div class="card">
+    <h3>Long Entry – Step by Step</h3>
+    <div class="step-row"><span class="step-n">1</span><div><strong>Downtrend + Support Identify</strong><p>1hr chart – Price downtrend ઉઘડ. Previous Swing Lows = Support zone mark.</p></div></div>
+    <div class="step-row"><span class="step-n">2</span><div><strong>Bullish Pattern Wait</strong><p>Support ઉઘડ price આવે → Bullish candle pattern ની wait. Hammer / Engulfing / Morning Star.</p></div></div>
+    <div class="step-row"><span class="step-n">3</span><div><strong>Confirmation Candle</strong><p>Pattern ની <strong>next candle bullish close</strong> = Entry confirm. Single pattern alone = entry નહીં.</p></div></div>
+    <div class="step-row"><span class="step-n">4</span><div><strong>Long Entry Place</strong><p>Confirmation candle close ઉઘડ <strong>Buy Order</strong>. CoinDCX: Long position open.</p></div></div>
+    <div class="step-row"><span class="step-n">5</span><div><strong>Stop Loss + Target</strong><p>SL = Pattern ની lowest wick + 1-2% નીચે. Target = Next Resistance level.</p></div></div>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Extra Confirmation Filters</h3>
+      <p>✅ <strong>RSI &lt; 35-40</strong> = Oversold zone</p>
+      <p>✅ <strong>Volume spike</strong> on bullish candle</p>
+      <p>✅ <strong>4hr chart</strong> support confirm</p>
+      <p>✅ <strong>MACD bullish cross</strong></p>
+      <div class="ok"><p>2+ filters = High probability long trade.</p></div>
+    </div>
+    <div class="card">
+      <h3>Pattern Strength Ranking</h3>
+      <table style="width:100%;font-size:13px;border-collapse:collapse" id="rank-tbl">
+        <thead><tr><th style="text-align:left;padding:5px 0;font-size:12px;font-weight:500;color:var(--color-text-secondary)">Pattern</th><th style="text-align:right;padding:5px 0;font-size:12px;font-weight:500;color:var(--color-text-secondary)">Strength</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Common Mistakes – ટાળો</h3>
+    <div class="bad"><p>❌ <strong>No Confirmation</strong> – Pattern candle close = entry, next candle wait નહીં. False signal.</p></div>
+    <div class="bad"><p>❌ <strong>Wrong Location</strong> – Uptrend ઉઘડ bullish pattern = weak. Only Downtrend + Support.</p></div>
+    <div class="bad"><p>❌ <strong>No Stop Loss</strong> – Support break = big loss. SL mandatory.</p></div>
+    <div class="warn"><p>⚠️ Crypto ઉઘડ Fake support bounce common. Always volume confirm.</p></div>
+  </div>
+</div>
+
+<!-- QUIZ -->
+<div id="pg-quiz" class="pg">
+  <div class="card">
+    <h3 id="q-title">Quiz – Bullish Patterns Test</h3>
+    <p id="q-text" style="font-size:14px;font-weight:500;color:var(--color-text-primary);margin-bottom:12px"></p>
+    <div id="q-opts"></div>
+    <div id="q-feedback" style="display:none;margin-top:10px"></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px">
+      <span id="q-score" style="font-size:13px;color:var(--color-text-secondary)">Score: 0/0</span>
+      <button id="q-next" onclick="nextQ()" style="font-size:13px;padding:7px 16px;border-radius:var(--border-radius-md);border:0.5px solid var(--color-border-secondary);background:transparent;color:var(--color-text-secondary);cursor:pointer;display:none">Next ➜</button>
+    </div>
+  </div>
+</div>
+
+</div>
+</div>
+<script>
+const isDark=matchMedia('(prefers-color-scheme:dark)').matches;
+const green='#1D9E75',red='#E24B4A',amber='#EF9F27',blue='#378ADD',gray='#888780';
+const tc=isDark?'rgba(255,255,255,0.45)':'rgba(0,0,0,0.35)';
+
+const patterns=[
+  {id:'hm',name:'Hammer',type:'single',strength:4,
+   guj:'Long lower wick – Bears try, Bulls reject (support bounce)',
+   logic:'Open ₹100 → Low ₹92 → Close ₹100. Bears ₹92 push, Bulls reject → ₹100 close. Long lower wick = bear failure. Classic support reversal.',
+   rules:['Downtrend ઉઘડ support zone','Lower shadow ≥ 2× body','Upper shadow minimal','Next bullish candle = confirm'],
+   entry:'Next bullish candle close',sl:'Hammer Low − 1%',tp:'Next Resistance'},
+  {id:'pb',name:'Pin Bar',type:'single',strength:4,
+   guj:'Extreme lower wick – Strong rejection signal',
+   logic:'Price spike down, huge rejection. Lower wick = 3× body+. Close near open or high. Bulls completely dominated bears at support.',
+   rules:['Support / key level ઉઘડ','Lower wick ≥ 3× body','Close in upper 30% of range','Strong standalone signal'],
+   entry:'Pin Bar candle close or next open',sl:'Pin Bar Low − 1%',tp:'Next Resistance'},
+  {id:'dj',name:'Doji (Bullish)',type:'single',strength:2,
+   guj:'Open = Close – Indecision, reversal possible',
+   logic:'Open = Close (body tiny). Equal upper/lower wicks. Bears lost control but bulls not yet strong. Support ઉઘડ = warning signal.',
+   rules:['Support ઉઘડ downtrend','Body = zero / minimal','Needs strong next candle confirm','Dragonfly Doji = strongest bullish doji'],
+   entry:'Next strong bullish candle',sl:'Doji Low − 1.5%',tp:'Next Resistance'},
+  {id:'be',name:'Bullish Engulfing',type:'double',strength:5,
+   guj:'Bull candle = Bear candle ને સંપૂર્ણ ઢાંકે',
+   logic:'Candle 1: Small bear. Candle 2: Bull opens lower, closes higher than bear open. Fully "engulfs". Volume spike = very strong.',
+   rules:['Downtrend / Support ઉઘડ','2nd bull body > 1st bear body','Volume spike on 2nd candle','Strong – often no extra confirm needed'],
+   entry:'Engulfing candle close',sl:'Engulfing candle low − 1%',tp:'Next Resistance'},
+  {id:'ms',name:'Morning Star',type:'double',strength:5,
+   guj:'3-candle pattern – Bear, Doji/Small, Bull',
+   logic:'Candle 1: Strong bear. Candle 2: Small/Doji (indecision). Candle 3: Strong bull close above 1st midpoint. Momentum full shift.',
+   rules:['Downtrend ઉઘડ support','3 candles: Bear + Small/Doji + Bull','3rd candle 1st candle midpoint cross','Strongest 3-candle bullish pattern'],
+   entry:'3rd candle close',sl:'2nd candle low − 1%',tp:'1st candle high'},
+  {id:'tw',name:'Tweezer Bottom',type:'double',strength:3,
+   guj:'2 candles same low – Double support test, strong hold',
+   logic:'Candle 1: Bear – hits low. Candle 2: Bull – hits same low, rejects. Double rejection from exact same price = strong support confirmed.',
+   rules:['2 candles with nearly identical lows','1st = bear, 2nd = bull','Support zone ઉઘડ','Next bullish candle confirm'],
+   entry:'2nd candle close or next open',sl:'Common Low − 1%',tp:'Next Resistance'},
+];
+
+const rankData=[
+  ['Morning Star','★★★★★'],
+  ['Bullish Engulfing','★★★★★'],
+  ['Hammer','★★★★'],
+  ['Pin Bar','★★★★'],
+  ['Tweezer Bottom','★★★'],
+  ['Doji (Bullish)','★★'],
+];
+
+// ── helpers ──────────────────────────────────────────────
+function svgCandle(cx,y,bodyH,lwick,uwick,bw,col){
+  const fill=col;
+  return `<line x1="${cx}" y1="${y-uwick}" x2="${cx}" y2="${y}" stroke="${fill}" stroke-width="2"/>
+<rect x="${cx-bw/2}" y="${y}" width="${bw}" height="${Math.max(2,bodyH)}" rx="2" fill="${fill}"/>
+<line x1="${cx}" y1="${y+bodyH}" x2="${cx}" y2="${y+bodyH+lwick}" stroke="${fill}" stroke-width="2"/>`;
+}
+
+function singleSVG(id){
+  const W=100,H=160,cx=50;
+  const cfgs={
+    hm:{uwick:4,bodyH:18,lwick:72,col:green},
+    pb:{uwick:4,bodyH:12,lwick:90,col:green},
+    dj:{uwick:40,bodyH:3,lwick:40,col:gray},
+  };
+  const c=cfgs[id];if(!c)return'';
+  return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="display:block;margin:0 auto">
+    ${svgCandle(cx,20,c.bodyH,c.lwick,c.uwick,26,c.col)}
+  </svg>`;
+}
+
+function doubleSVG(id){
+  if(id==='ms'){
+    return `<svg width="180" height="140" viewBox="0 0 180 140" style="display:block;margin:0 auto">
+      ${svgCandle(28,25,32,4,4,20,red)}
+      ${svgCandle(82,42,6,8,8,14,amber)}
+      ${svgCandle(136,22,34,4,4,20,green)}
+      <text x="90" y="120" font-size="10" fill="${tc}" font-family="sans-serif" text-anchor="middle">Bear + Doji + Bull</text>
+    </svg>`;
+  }
+  if(id==='be'){
+    return `<svg width="140" height="140" viewBox="0 0 140 140" style="display:block;margin:0 auto">
+      ${svgCandle(36,54,20,4,4,16,red)}
+      ${svgCandle(88,40,52,4,4,24,green)}
+      <text x="70" y="120" font-size="10" fill="${tc}" font-family="sans-serif" text-anchor="middle">Bear wrapped by Bull</text>
+    </svg>`;
+  }
+  if(id==='tw'){
+    return `<svg width="140" height="140" viewBox="0 0 140 140" style="display:block;margin:0 auto">
+      ${svgCandle(40,30,30,50,4,18,red)}
+      ${svgCandle(90,30,30,50,4,18,green)}
+      <line x1="24" y1="110" x2="106" y2="110" stroke="${amber}" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <text x="70" y="128" font-size="10" fill="${tc}" font-family="sans-serif" text-anchor="middle">Same Low = Support</text>
+    </svg>`;
+  }
+  return'';
+}
+
+function renderDetail(pat,el){
+  const isMulti=['be','ms','tw'].includes(pat.id);
+  const svg=isMulti?doubleSVG(pat.id):singleSVG(pat.id);
+  el.innerHTML=`<div style="display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap">
+    <div style="flex-shrink:0">${svg}</div>
+    <div style="flex:1;min-width:180px">
+      <h3>${pat.name} <span class="badge ${isMulti?'bb':'bg'}">${isMulti?'Multi':'Single'} Candle</span></h3>
+      <p style="color:var(--color-text-primary);font-weight:500">${pat.guj}</p>
+      <p>${pat.logic}</p>
+      <div class="ok" style="margin-top:8px">
+        <p style="margin-bottom:4px"><strong>Rules:</strong></p>
+        ${pat.rules.map(r=>`<p>• ${r}</p>`).join('')}
+      </div>
+      <div class="grid3" style="margin-top:8px">
+        <div class="mini"><div class="lbl">Entry</div><div class="val">${pat.entry}</div></div>
+        <div class="mini"><div class="lbl">Stop Loss</div><div class="val">${pat.sl}</div></div>
+        <div class="mini"><div class="lbl">Target</div><div class="val">${pat.tp}</div></div>
+      </div>
+    </div>
+  </div>`;
+}
+
+// ── Overview canvas ──────────────────────────────────────
+function drawOverview(){
+  const canvas=document.getElementById('ovCanvas');
+  if(!canvas)return;
+  const W=Math.min(640,canvas.offsetWidth||600),H=180;
+  const dpr=window.devicePixelRatio||1;
+  canvas.width=W*dpr;canvas.height=H*dpr;
+  canvas.style.height=H+'px';
+  const ctx=canvas.getContext('2d');
+  ctx.scale(dpr,dpr);
+  ctx.clearRect(0,0,W,H);
+  const n=6,slot=W/n;
+  const draw=[
+    (cx)=>{// Hammer
+      ctx.strokeStyle=green;ctx.lineWidth=1.5;
+      ctx.beginPath();ctx.moveTo(cx,55);ctx.lineTo(cx,59);ctx.stroke();
+      ctx.fillStyle=green;ctx.fillRect(cx-10,59,20,16);
+      ctx.beginPath();ctx.moveTo(cx,75);ctx.lineTo(cx,140);ctx.stroke();
+    },
+    (cx)=>{// Pin Bar
+      ctx.strokeStyle=green;ctx.lineWidth=1.5;
+      ctx.beginPath();ctx.moveTo(cx,45);ctx.lineTo(cx,50);ctx.stroke();
+      ctx.fillStyle=green;ctx.fillRect(cx-9,50,18,12);
+      ctx.beginPath();ctx.moveTo(cx,62);ctx.lineTo(cx,145);ctx.stroke();
+    },
+    (cx)=>{// Doji
+      ctx.strokeStyle=gray;ctx.lineWidth=1.5;
+      ctx.beginPath();ctx.moveTo(cx,50);ctx.lineTo(cx,90);ctx.stroke();
+      ctx.fillStyle=gray;ctx.fillRect(cx-10,90,20,3);
+      ctx.beginPath();ctx.moveTo(cx,93);ctx.lineTo(cx,133);ctx.stroke();
+    },
+    (cx)=>{// Bullish Engulfing
+      ctx.strokeStyle=red;ctx.lineWidth=1.5;
+      ctx.fillStyle=red;ctx.fillRect(cx-8,74,16,18);
+      ctx.strokeStyle=green;ctx.lineWidth=1.5;
+      ctx.beginPath();ctx.moveTo(cx+18,60);ctx.lineTo(cx+18,65);ctx.stroke();
+      ctx.fillStyle=green;ctx.fillRect(cx+9,65,18,48);
+      ctx.beginPath();ctx.moveTo(cx+18,113);ctx.lineTo(cx+18,118);ctx.stroke();
+    },
+    (cx)=>{// Morning Star
+      ctx.fillStyle=red;ctx.fillRect(cx-20,55,16,28);
+      ctx.fillStyle=amber;ctx.fillRect(cx-4,75,8,6);
+      ctx.fillStyle=green;ctx.fillRect(cx+8,58,16,28);
+    },
+    (cx)=>{// Tweezer Bottom
+      ctx.strokeStyle=red;ctx.lineWidth=1.5;
+      ctx.beginPath();ctx.moveTo(cx-14,45);ctx.lineTo(cx-14,58);ctx.stroke();
+      ctx.fillStyle=red;ctx.fillRect(cx-22,58,16,20);
+      ctx.beginPath();ctx.moveTo(cx-14,78);ctx.lineTo(cx-14,100);ctx.stroke();
+      ctx.strokeStyle=green;ctx.lineWidth=1.5;
+      ctx.beginPath();ctx.moveTo(cx+14,45);ctx.lineTo(cx+14,58);ctx.stroke();
+      ctx.fillStyle=green;ctx.fillRect(cx+6,58,16,20);
+      ctx.beginPath();ctx.moveTo(cx+14,78);ctx.lineTo(cx+14,100);ctx.stroke();
+      ctx.setLineDash([4,3]);ctx.strokeStyle=amber;ctx.lineWidth=1;
+      ctx.beginPath();ctx.moveTo(cx-26,100);ctx.lineTo(cx+26,100);ctx.stroke();
+      ctx.setLineDash([]);
+    },
+  ];
+  draw.forEach((fn,i)=>fn(slot*i+slot/2));
+
+  const labelsEl=document.getElementById('ov-labels');
+  if(labelsEl){
+    labelsEl.innerHTML=patterns.map(p=>`<div style="text-align:center"><div style="font-size:11px;font-weight:500;color:var(--color-text-primary)">${p.name}</div><div style="font-size:10px;color:var(--color-text-secondary)">${p.type==='single'?'1 candle':p.id==='ms'?'3 candles':'2 candles'}</div></div>`).join('');
+  }
+}
+
+// ── Single / Double grids ────────────────────────────────
+function buildSingleGrid(){
+  const el=document.getElementById('single-grid');if(!el)return;
+  const singles=patterns.filter(p=>p.type==='single');
+  el.innerHTML='';
+  singles.forEach((p,i)=>{
+    const card=document.createElement('div');
+    card.className='pat-card'+(i===0?' on':'');
+    card.innerHTML=singleSVG(p.id)+`<div class="pat-name">${p.name}</div><div class="pat-sub">${p.guj.substring(0,32)}...</div>`;
+    card.onclick=()=>{
+      document.querySelectorAll('#single-grid .pat-card').forEach(c=>c.classList.remove('on'));
+      card.classList.add('on');
+      renderDetail(p,document.getElementById('single-detail-content'));
+    };
+    el.appendChild(card);
+  });
+  renderDetail(singles[0],document.getElementById('single-detail-content'));
+}
+
+function buildDoubleGrid(){
+  const el=document.getElementById('double-grid');if(!el)return;
+  const doubles=patterns.filter(p=>p.type==='double');
+  el.innerHTML='';
+  doubles.forEach((p,i)=>{
+    const card=document.createElement('div');
+    card.className='pat-card'+(i===0?' on':'');
+    card.innerHTML=`<div style="height:110px;display:flex;align-items:center;justify-content:center">${doubleSVG(p.id)}</div><div class="pat-name">${p.name}</div><div class="pat-sub">${p.guj.substring(0,32)}...</div>`;
+    card.onclick=()=>{
+      document.querySelectorAll('#double-grid .pat-card').forEach(c=>c.classList.remove('on'));
+      card.classList.add('on');
+      renderDetail(p,document.getElementById('double-detail-content'));
+    };
+    el.appendChild(card);
+  });
+  renderDetail(doubles[0],document.getElementById('double-detail-content'));
+}
+
+function buildRankTable(){
+  const tbody=document.querySelector('#rank-tbl tbody');if(!tbody)return;
+  tbody.innerHTML=rankData.map(([n,s])=>`<tr><td style="padding:5px 0;border-top:0.5px solid var(--color-border-tertiary);font-size:13px">${n}</td><td style="text-align:right;padding:5px 0;border-top:0.5px solid var(--color-border-tertiary);color:${green}">${s}</td></tr>`).join('');
+}
+
+// ── Live chart ───────────────────────────────────────────
+const liveScenes={
+  hm:{
+    data:[
+      {o:65,h:66,l:63.5,c:64.8},{o:64.8,h:65.5,l:62,c:62.5},
+      {o:62.5,h:63,l:60,c:60.5},{o:60.5,h:61,l:58,c:58.5},
+      {o:58.5,h:59,l:55,c:58.8},{o:58.8,h:59.5,l:54,c:58.5},
+      {o:58.5,h:58.8,l:53,c:58.2},{o:58.2,h:58.4,l:54,c:58.1},
+      {o:58.1,h:62,l:57.8,c:61.5},{o:61.5,h:64,l:61,c:63.5},
+      {o:63.5,h:66,l:63,c:65.5},
+    ],
+    patIdx:7,supY:54,
+    desc:'BTC Downtrend ઉઘડ Hammer. Low ₹54k, Body ₹58k. Lower wick = ₹4k long, body tiny. Strong bull rejection at support ₹54k.'
+  },
+  be:{
+    data:[
+      {o:42,h:43,l:41,c:42.5},{o:42.5,h:43,l:40.5,c:41},
+      {o:41,h:41.5,l:39,c:39.5},{o:39.5,h:40,l:37.5,c:38},
+      {o:38,h:38.5,l:36,c:36.5},{o:36.5,h:37,l:35,c:35.5},
+      {o:35.5,h:36,l:34.5,c:35},{o:35,h:35.5,l:34.2,c:34.8},
+      {o:34.8,h:38.5,l:34.5,c:38},{o:38,h:40.5,l:37.5,c:40},
+      {o:40,h:42,l:39.5,c:41.5},
+    ],
+    patIdx:8,supY:34.5,
+    desc:'ETH Bullish Engulfing. Previous bear ₹35→₹34.8. Engulfing bull opens ₹34.8 → closes ₹38. Full wrap. Volume spike. Strong buy.'
+  },
+  ms:{
+    data:[
+      {o:70,h:71,l:69,c:70.5},{o:70.5,h:71,l:68.5,c:69},
+      {o:69,h:69.5,l:66,c:66.5},{o:66.5,h:67,l:64,c:64.5},
+      {o:64.5,h:65,l:62,c:62.5},{o:62.5,h:63,l:60,c:60.5},
+      {o:60.5,h:61,l:58,c:58.8},{o:58.8,h:59,l:57.5,c:57.8},
+      {o:57.8,h:58.1,l:57.5,c:57.9},{o:57.9,h:63,l:57.7,c:62.5},
+      {o:62.5,h:65,l:62,c:64.5},{o:64.5,h:67,l:64,c:66},
+    ],
+    patIdx:8,supY:57.5,
+    desc:'Morning Star. Candle 7: Bear ₹58.8→₹58.8. Candle 8: Doji (tiny body). Candle 9: Bull ₹62.5. 3-candle reversal. Support ₹57.5 hold.'
+  },
+};
+
+let curLive='hm';
+function loadLive(key,btn){
+  curLive=key;
+  document.querySelectorAll('#pg-chart .tab').forEach(b=>b.classList.remove('on'));
+  if(btn)btn.classList.add('on');
+  setTimeout(()=>drawLiveChart(key),30);
+}
+
+function drawLiveChart(key){
+  const canvas=document.getElementById('liveChart');if(!canvas)return;
+  const sc=liveScenes[key];
+  const dpr=window.devicePixelRatio||1;
+  const W=canvas.offsetWidth||600,H=300;
+  canvas.width=W*dpr;canvas.height=H*dpr;canvas.style.height=H+'px';
+  const ctx=canvas.getContext('2d');ctx.scale(dpr,dpr);ctx.clearRect(0,0,W,H);
+
+  const pad={l:44,r:20,t:20,b:20};
+  const cw=W-pad.l-pad.r,ch=H-pad.t-pad.b;
+  const data=sc.data;
+  const prices=data.flatMap(d=>[d.h,d.l]);
+  const minP=Math.min(...prices)-1,maxP=Math.max(...prices)+2;
+  const xOf=i=>pad.l+i*(cw/(data.length-1));
+  const yOf=p=>pad.t+ch-(p-minP)/(maxP-minP)*ch;
+
+  // grid
+  ctx.lineWidth=0.5;
+  for(let i=0;i<5;i++){
+    const y=pad.t+i*(ch/4);
+    ctx.strokeStyle=isDark?'rgba(255,255,255,0.05)':'rgba(0,0,0,0.05)';
+    ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(W-pad.r,y);ctx.stroke();
+    ctx.fillStyle=tc;ctx.font='10px sans-serif';ctx.textAlign='right';
+    ctx.fillText((maxP-i/4*(maxP-minP)).toFixed(0),pad.l-4,y+4);
+  }
+  // support
+  if(sc.supY){
+    const sy=yOf(sc.supY);
+    ctx.setLineDash([6,3]);ctx.strokeStyle=green;ctx.lineWidth=1.2;
+    ctx.beginPath();ctx.moveTo(pad.l,sy);ctx.lineTo(W-pad.r,sy);ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle=green;ctx.font='10px sans-serif';ctx.textAlign='left';
+    ctx.fillText('Support '+sc.supY+'k',pad.l+4,sy-4);
+  }
+  // candles
+  const bw=Math.max(4,(cw/data.length)*0.55);
+  data.forEach((d,i)=>{
+    const x=xOf(i),bull=d.c>=d.o,col=bull?green:red;
+    ctx.strokeStyle=col;ctx.lineWidth=0.8;
+    ctx.beginPath();ctx.moveTo(x,yOf(d.h));ctx.lineTo(x,yOf(d.l));ctx.stroke();
+    ctx.fillStyle=col;
+    ctx.fillRect(x-bw/2,yOf(Math.max(d.o,d.c)),bw,Math.max(1.5,Math.abs(yOf(d.o)-yOf(d.c))));
+    // highlight pattern
+    const isMs=key==='ms'&&(i===sc.patIdx-1||i===sc.patIdx||i===sc.patIdx+1);
+    const isOther=key!=='ms'&&i===sc.patIdx;
+    const isPrev=key!=='ms'&&i===sc.patIdx-1;
+    if(isMs||isOther||isPrev){
+      ctx.strokeStyle=amber;ctx.lineWidth=1.8;
+      ctx.strokeRect(x-bw/2-4,yOf(d.h)-5,bw+8,yOf(d.l)-yOf(d.h)+10);
+    }
+  });
+  // label
+  const lx=xOf(sc.patIdx);
+  const label=key==='hm'?'HAMMER':key==='be'?'ENGULFING':'MORNING STAR';
+  ctx.fillStyle=amber;ctx.font='bold 10px sans-serif';ctx.textAlign='center';
+  ctx.fillText(label,lx,yOf(data[sc.patIdx].h)-12);
+  // entry arrow
+  const ei=sc.patIdx+(key==='ms'?1:1);
+  if(ei<data.length&&data[ei].c>data[ei].o){
+    const ex=xOf(ei);
+    ctx.fillStyle=green;ctx.font='bold 10px sans-serif';ctx.textAlign='center';
+    ctx.fillText('LONG ↑',ex,yOf(data[ei].h)-12);
+  }
+  const descEl=document.getElementById('live-desc');
+  if(descEl)descEl.innerHTML=`<div class="ok"><p>${sc.desc}</p></div>`;
+}
+
+// ── Quiz ─────────────────────────────────────────────────
+const quizQs=[
+  {q:'Bullish pattern ક્યાં valid (powerful) signal આપે?',
+   opts:['Uptrend ઉઘડ resistance','Downtrend ઉઘડ Support zone','Sideways market','Any random candle'],
+   ans:1,exp:'Downtrend bottom + Support zone ઉઘડ bullish pattern = powerful. Location = signal ની 50% value.'},
+  {q:'Bullish Engulfing pattern ઓળખ ક્યી?',
+   opts:['Small bull candle','Bull candle = Bear candle ને body ઉઘડ fully wrap','Two equal lows','Long upper wick'],
+   ans:1,exp:'Bull candle ≥ previous bear candle body. Fully engulfs = bears completely defeated.'},
+  {q:'Morning Star pattern ઉઘડ _______ candles.',
+   opts:['1','2','3','4'],
+   ans:2,exp:'3 candles: Strong Bear + Small/Doji + Strong Bull. Most reliable multi-candle bullish pattern.'},
+  {q:'Bullish pattern Entry confirm ક્યારે?',
+   opts:['Pattern candle open','Pattern candle wick','Next bullish confirmation candle close','RSI 30 hit'],
+   ans:2,exp:'Next candle bullish close = confirmation. Pattern alone = signal only. Confirm = entry.'},
+  {q:'Tweezer Bottom ની main condition ક્યી?',
+   opts:['Two candles same high','Two candles same low – Double support test','Large bull body','Long upper wicks'],
+   ans:1,exp:'2 candles = almost same low. 1st bear, 2nd bull. Same price = double rejection = strong support.'},
+];
+
+let qIdx=0,score=0,answered=0;
+function renderQ(){
+  if(qIdx>=quizQs.length){
+    const pct=Math.round(score/quizQs.length*100);
+    const msg=pct>=80?'Bullish pattern expert! 🎯':pct>=60?'Good – practice more.':'Review patterns again.';
+    document.getElementById('q-title').textContent='Score: '+score+'/'+quizQs.length+' ('+pct+'%) – '+msg;
+    document.getElementById('q-text').textContent='';
+    document.getElementById('q-opts').innerHTML='';
+    document.getElementById('q-feedback').style.display='none';
+    document.getElementById('q-next').style.display='none';
+    return;
+  }
+  const q=quizQs[qIdx];
+  document.getElementById('q-title').textContent='Question '+(qIdx+1)+'/'+quizQs.length;
+  document.getElementById('q-text').textContent=q.q;
+  document.getElementById('q-feedback').style.display='none';
+  document.getElementById('q-next').style.display='none';
+  const opts=document.getElementById('q-opts');
+  opts.innerHTML='';
+  q.opts.forEach((o,i)=>{
+    const btn=document.createElement('button');
+    btn.className='quiz-opt';
+    btn.textContent=['A. ','B. ','C. ','D. '][i]+o;
+    btn.onclick=()=>{
+      document.querySelectorAll('.quiz-opt').forEach(b=>b.onclick=null);
+      const ok=i===q.ans;
+      if(ok){score++;btn.classList.add('correct')}
+      else{btn.classList.add('wrong');document.querySelectorAll('.quiz-opt')[q.ans].classList.add('correct')}
+      answered++;
+      const fb=document.getElementById('q-feedback');
+      fb.innerHTML=`<div class="${ok?'ok':'bad'}"><p>${ok?'Correct! ✅':'Incorrect. ❌'} ${q.exp}</p></div>`;
+      fb.style.display='block';
+      document.getElementById('q-next').style.display='inline-block';
+      document.getElementById('q-score').textContent='Score: '+score+'/'+answered;
+    };
+    opts.appendChild(btn);
+  });
+  document.getElementById('q-score').textContent='Score: '+score+'/'+qIdx;
+}
+function nextQ(){qIdx++;renderQ();}
+
+function showPg(id){
+  document.querySelectorAll('.pg').forEach(p=>p.classList.remove('on'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'));
+  document.getElementById('pg-'+id).classList.add('on');
+  event.target.classList.add('on');
+  if(id==='overview') setTimeout(drawOverview,50);
+  if(id==='single') buildSingleGrid();
+  if(id==='double') buildDoubleGrid();
+  if(id==='chart') setTimeout(()=>loadLive('hm',document.getElementById('btn-hm')),50);
+  if(id==='rules') buildRankTable();
+  if(id==='quiz') renderQ();
+}
+
+window.showPg=showPg; window.loadLive=loadLive; window.nextQ=nextQ;
+
+window.addEventListener('load',()=>{
+  setTimeout(()=>{drawOverview();buildRankTable();},100);
+});
+window.addEventListener('resize',()=>{
+  if(document.getElementById('pg-overview').classList.contains('on')) drawOverview();
+  if(document.getElementById('pg-chart').classList.contains('on')) drawLiveChart(curLive);
+});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</body>
+</html>
